@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Discover Kenya and get in touch with our Nairobi-based team to plan your trip.">
+  <title>About &amp; Contact | Discover Kenya</title>
+  <link rel="stylesheet" href="CSS/about.css">
+</head>
+<body>
+  <!-- 1. HEADER -->
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="IMAGES/logo.jpg" width="100" height="100" alt="">
+      <span>Discover <em>Kenya</em></span>
+    </a>
+
+    <button type="button" class="menu-button" id="menuButton"
+            aria-label="Open menu" aria-expanded="false" aria-controls="mainMenu">&#9776;</button>
+
+    <nav id="mainMenu" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="plan.html">Plan Your Trip</a>
+      <a href="about.html" class="active" aria-current="page">About &amp; Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 2. HERO -->
+    <section class="hero">
+      <h1>About &amp; Contact</h1>
+      <p class="hero-sub">Local knowledge, warm hospitality and responsible travel are at the heart of every journey we create.</p>
+    </section>
+
+    <!-- 3. OUR STORY -->
+    <section class="story">
+      <div class="story-image">
+        <img src="IMAGES/laikipia.jpeg" alt="Laikipia landscape" width="500" height="400" loading="lazy">
+        <div class="badge">
+          <strong>6</strong>
+          <span>Iconic destinations to explore</span>
+        </div>
+      </div>
+
+      <div class="story-text">
+        <h2>Born from a lifelong love of Kenya.</h2>
+        <p class="lead">Discover Kenya began with a simple belief:the most meaningful journeys are built on genuine connection and shared effort</p>
+        <p>We are five students from the Catholic University of Eastern Africa (CUEA), studying Chemistry, Actuarial Science and Computer Science. Different fields, one shared passion,showing the beauty of Kenya to the world.</p>
+        <p>Every page of this website is the result of teamwork. We combined our different skills to design, build and refine a platform that helps travellers discover Kenya's destinations and plan their journeys with confidence</p>
+      </div>
+    </section>
+   <!--4 MEET our team*-->
+<section class="team-section">
+  <div class="container">
+    <h2 class="section-title">Meet the team</h2>
+    
+    <div class="team-grid">
+      <article class="team-card">
+        <div class="avatar icon" style="background: #166534;">💻</div>
+        <h3 class="name">WAMOCHA Ken</h3>
+        <p class="role">Computer Science</p>
+      </article>
+
+      <article class="team-card">
+        <div class="avatar icon" style="background: #15803d;">🖥️</div>
+        <h3 class="name">LIKOKO Esther</h3>
+        <p class="role">Computer Science</p>
+      </article>
+
+      <article class="team-card">
+        <div class="avatar icon" style="background: #166534;">⌨️</div>
+        <h3 class="name">MUGUNA Muriuki</h3>
+        <p class="role">Computer Science</p>
+      </article>
+
+      <article class="team-card">
+        <div class="avatar icon" style="background: #1e40af;">📊</div>
+        <h3 class="name">MURIITHI Makena</h3>
+        <p class="role">Actuarial Science</p>
+      </article>
+
+      <article class="team-card featured">
+        <div class="avatar icon" style="background: #92400e;">🧪</div>
+        <h3 class="name">MISANGANANO Rosalie</h3>
+        <p class="role">Chemistry</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <!-- 5. CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact-info">
+        <h2>We’d love to hear from you.</h2>
+        <p class="lead">Whether you’re ready to plan or simply curious, our team is here to help.</p>
+
+        <dl class="contact-list">
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:discoverkenya@gmail.com">discoverkenya@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>Visit</dt>
+            <dd>Nairobi, Kenya</dd>
+          </div>
+        </dl>
+      </div>
+<form action="https://formspree.io/f/xkjrarko" method="POST" novalidate>
+  <div class="field">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required>
+    <span class="error"></span>
+  </div>
+
+  <div class="field">
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+    <span class="error"></span>
+  </div>
+
+  <div class="field">
+    <label for="message">Message</label>
+    <textarea id="message" name="message" required></textarea>
+    <span class="error"></span>
+  </div>
+
+  <button type="submit" class="btn">Send message</button>
+</form>
+      </div>
+    </section>
+
+    <!-- 6. CALL TO ACTION -->
+    <section class="cta">
+      <div>
+        <h2>Ready to plan your trip?</h2>
+        <p>Let our local experts create a journey made just for you.</p>
+      </div>
+      <a href="plan.html" class="cta-button">Start planning &rarr;</a>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="IMAGES/logo.jpg" width="100" height="100" alt="Discover Kenya logo" class="footer-logo" loading="lazy">
+        <span>Discover <em>Kenya</em></span>
+        <p>Your trusted guide to unforgettable travel experiences across Kenya.</p>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <h3>Quick links</h3>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="plan.html">Plan Your Trip</a>
+        <a href="about.html">About &amp; Contact</a>
+      </nav>
+
+      <div>
+        <h3>Contact</h3>
+        <p><a href="mailto:discoverkenya@gmail.com">discoverkenya@gmail.com</a></p>
+        <p>Nairobi, Kenya</p>
+      </div>
+
+      <div>
+        <h3>Follow us</h3>
+        <a href="https://www.whatsapp.com/?lang=fr" target="_blank" class="social">F</a>
+        <a href="https://www.instagram.com/" target="_blank" class="social">IG</a>
+        <a href="https://www.pinterest.com/" target="_blank" class="social">P</a>
+        <p>Travel stories and wild inspiration, shared weekly.</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year">2026</span> Discover Kenya. All rights reserved.</p>
+      <p>Travel well. Tread lightly.</p>
+    </div>
+  </footer>
+
+  <script src="JS/about.js" defer></script>
+</body>
+</html>

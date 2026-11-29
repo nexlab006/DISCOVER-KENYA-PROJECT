@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan Your Trip | Discover Kenya</title>
+    <link rel="stylesheet" href="CSS/plan.css">
+</head>
+<body>
+     <!-- ========== HEADER + HERO ========== -->
+  <header class="hero">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="IMAGES/logo.jpg" width="100"height="100" alt="Discover Kenya logo">
+        <span>Discover <span class="orange">Kenya</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">&#9776;</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="plan.html" class="active">Plan Your Trip</a></li>
+        <li><a href="about.html">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-text">
+      <p class="eyebrow">Your journey starts here</p>
+      <h1>Plan Your Trip</h1>
+      <p class="hero-sub">Tell us what inspires you and our Kenya specialists will create a seamless, deeply personal itinerary.</p>
+    </div>
+  </header>
+
+  <!-- ========== INTRO + FORM ========== -->
+  <main class="plan">
+    <div class="plan-grid">
+
+      <!-- Left side -->
+      <section class="plan-intro">
+        <p class="eyebrow">Designed around you</p>
+        <h2>Let’s create something extraordinary.</h2>
+        <p class="lead">No two travellers are alike. Share a little about your dream journey and we’ll take care of every detail.</p>
+
+        <ol class="steps">
+          <li>
+            <span class="step-number">01</span>
+            <div>
+              <h3>Tell us what inspires you</h3>
+              <p>Your interests, travel style and wish list.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number">02</span>
+            <div>
+              <h3>Speak with a specialist</h3>
+              <p>A personal conversation with someone who knows Kenya.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number">03</span>
+            <div>
+              <h3>Receive your itinerary</h3>
+              <p>A considered proposal, refined until it feels just right.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Right side: the form -->
+      <section class="form-card">
+        <h2>Start your journey</h2>
+        <p class="required-note">Fields marked * are required.</p>
+
+        <form id="tripForm" novalidate>
+          <div class="row two">
+            <div class="field">
+              <label for="firstName">First name *</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Your first name">
+              <small class="error" id="firstNameError"></small>
+            </div>
+            <div class="field">
+              <label for="lastName">Last name *</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Your last name">
+              <small class="error" id="lastNameError"></small>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="email">Email address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com">
+              <small class="error" id="emailError"></small>
+            </div>
+          </div>
+
+          <div class="row two">
+            <div class="field">
+              <label for="travelDate">When would you like to travel?</label>
+              <input type="date" id="travelDate" name="travelDate">
+            </div>
+            <div class="field">
+              <label for="travellers">Number of travellers</label>
+              <select id="travellers" name="travellers">
+                <option value="">Select</option>
+                <option value="1">1 traveller</option>
+                <option value="2">2 travellers</option>
+                <option value="3-4">3 – 4 travellers</option>
+                <option value="5-8">5 – 8 travellers</option>
+                <option value="9+">9 or more</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="message">What would make this trip unforgettable?</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your interests, celebrations or must-see places..."></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn">Send my enquiry <span>&rarr;</span></button>
+          <p class="success" id="successMessage" hidden>Thank you! We have received your enquiry and will reply within 24 hours.</p>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <img src="IMAGES/logo.jpg" width="100" height="100" alt="Discover Kenya logo">
+          <span>Discover <span class="orange">Kenya</span></span>
+        </a>
+        <p>Your trusted guide to unforgettable travel experiences across Kenya.</p>
+      </div>
+
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+          <li><a href="plan.html">Plan Your Trip</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>discoverkenya@gmail.com</li>
+          <li>Nairobi, Kenya</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow us</h4>
+        <div class="socials">
+          <a href="https://www.whatsapp.com/?lang=fr" target="_blank" >F</a>
+          <a href="https://www.instagram.com/" target="_blank" >IG</a>
+          <a href="https://www.pinterest.com/" target="_blank">P</a>
+        </div>
+        <p class="small">Travel stories and wild inspiration, shared weekly.</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Discover Kenya. All rights reserved.</span>
+      <span>Travel well. Tread lightly.</span>
+    </div>
+  </footer>
+
+  <script src="JS/plan.js?v=20261127b"></script>
+</body>
+</html>
