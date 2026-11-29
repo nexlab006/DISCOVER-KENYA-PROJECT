@@ -447,3 +447,76 @@ h1, h2, h3, h4 {
 .footer-bottom #year {
   font-weight: 600;
 }
+/* ==========================================================
+   PHONE AND TABLET (screens 768px wide or smaller)
+   ========================================================== */
+@media (max-width: 768px) {
+
+  /* Part 1: header, smaller logo and name */
+  .site-header {
+    padding: 8px 5%;
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .logo img {
+    width: 48px;
+    height: 48px;
+  }
+
+  /* Part 2: hero, less space on the sides */
+  .hero {
+    min-height: 75vh;
+    padding: 0 5%;
+  }
+
+  /* Part 3: welcome, two columns become one */
+  .welcome {
+    padding: 60px 0 40px;
+  }
+
+  .welcome-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  /* Part 4: top places, title and link stack, cards one under the other */
+  .dest-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  /* Part 5: Ready to plan, text above the button */
+  .cta-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 36px 6%;
+  }
+
+  /* Part 6: footer, four columns become one */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .footer-bottom p {
+    white-space: normal;
+  }
+}
