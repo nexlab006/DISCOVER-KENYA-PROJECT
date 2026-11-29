@@ -48,6 +48,12 @@ h1, h2, h3, h4 {
   transition: padding 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
 }
 
+/* The JavaScript adds "scrolled" after 80px of scrolling */
+.site-header.scrolled {
+  padding: 4px 5%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
 .logo {
   display: flex;
   align-items: center;
@@ -85,6 +91,7 @@ h1, h2, h3, h4 {
   border-bottom-color: rgba(197, 138, 43, 1);
 }
 
+/* The menu button is hidden on computers */
 .menu-button {
   display: none;
   background: none;
@@ -180,6 +187,7 @@ h1, h2, h3, h4 {
 .button.secondary-button:hover {
   border-color: rgba(255, 255, 255, 1);
 }
+
 /* ---------- WELCOME ---------- */
 .welcome {
   background: rgba(245, 236, 215, 1);
@@ -297,7 +305,6 @@ h1, h2, h3, h4 {
   margin: 0 0 16px;
 }
 
-
 /* ---------- CTA ---------- */
 .cta {
   background: rgba(251, 246, 234, 1);
@@ -317,9 +324,22 @@ h1, h2, h3, h4 {
   gap: 32px;
 }
 
-.cta .label { color: rgba(197, 138, 43, 1); font-style: italic; margin-bottom: 8px; }
-.cta h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin: 0 0 8px; color: rgba(255, 255, 255, 1); }
-.cta p { margin: 0; color: rgba(232, 226, 210, 1); }
+.cta .label {
+  color: rgba(197, 138, 43, 1);
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.cta h2 {
+  font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+  margin: 0 0 8px;
+  color: rgba(255, 255, 255, 1);
+}
+
+.cta p {
+  margin: 0;
+  color: rgba(232, 226, 210, 1);
+}
 
 .main-button {
   flex-shrink: 0;
@@ -330,7 +350,10 @@ h1, h2, h3, h4 {
   font-weight: 700;
   display: inline-block;
 }
-.main-button:hover { background: rgba(224, 165, 66, 1); }
+
+.main-button:hover {
+  background: rgba(224, 165, 66, 1);
+}
 
 /* ---------- FOOTER ---------- */
 .site-footer {
@@ -355,7 +378,7 @@ h1, h2, h3, h4 {
   margin-bottom: 12px;
 }
 
-/* Brand name only , so it never affects social icons */
+/* Brand name only, so it never affects social icons */
 .site-footer .footer-grid > div > span {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.5rem;
@@ -386,7 +409,7 @@ h1, h2, h3, h4 {
   color: rgba(197, 138, 43, 1);
 }
 
-/* ---------- SOCIAL ICONS (centered in the circle) ---------- */
+/* ---------- SOCIAL ICONS ---------- */
 .socials {
   display: flex;
   align-items: center;
@@ -394,15 +417,14 @@ h1, h2, h3, h4 {
   margin: 10px 0 16px;
 }
 
-/* Higher specificity than ".site-footer a" so display/margin are not overridden */
 .site-footer .socials .social {
   display: flex;
-  align-items: center;      /* vertical centering */
-  justify-content: center;  /* horizontal centering */
+  align-items: center;
+  justify-content: center;
   flex: 0 0 40px;
   width: 40px;
   height: 40px;
-  margin: 0;                /* removes the 8px bottom margin that pushed icons up */
+  margin: 0;
   padding: 0;
   border: 1.5px solid rgba(143, 165, 150, 1);
   border-radius: 50%;
@@ -413,7 +435,6 @@ h1, h2, h3, h4 {
   color: rgba(216, 210, 194, 1);
   text-decoration: none;
 }
-
 
 .site-footer .socials .social svg,
 .site-footer .socials .social img {
@@ -427,7 +448,7 @@ h1, h2, h3, h4 {
   color: rgba(27, 26, 23, 1);
 }
 
-/* Bottom bar – force single line */
+/* Bottom bar */
 .footer-bottom {
   display: flex;
   justify-content: space-between;
@@ -447,15 +468,30 @@ h1, h2, h3, h4 {
 .footer-bottom #year {
   font-weight: 600;
 }
+
+/* ---------- SCROLL ANIMATION (used by index.js) ---------- */
+/* The JavaScript adds "animate-on-scroll", then "visible" when you reach the part */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 /* ==========================================================
    PHONE AND TABLET (screens 768px wide or smaller)
    ========================================================== */
 @media (max-width: 768px) {
 
-  /* Part 1: header, smaller logo and name */
+  /* Part 1: header, smaller logo, and room for the menu on a second line */
   .site-header {
     padding: 8px 5%;
     gap: 12px;
+    flex-wrap: wrap;
   }
 
   .logo {
@@ -467,13 +503,37 @@ h1, h2, h3, h4 {
     height: 48px;
   }
 
-  /* Part 2: hero, less space on the sides */
+  /* Part 2: show the menu button and hide the menu until it is tapped */
+  .menu-button {
+    display: block;
+  }
+
+  #mainMenu {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+    order: 3;
+    padding: 8px 0 12px;
+  }
+
+  /* The JavaScript adds "open" when you tap the button */
+  #mainMenu.open {
+    display: flex;
+  }
+
+  #mainMenu a {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  /* Part 3: hero, less space on the sides */
   .hero {
     min-height: 75vh;
     padding: 0 5%;
   }
 
-  /* Part 3: welcome, two columns become one */
+  /* Part 4: welcome, two columns become one */
   .welcome {
     padding: 60px 0 40px;
   }
@@ -483,7 +543,7 @@ h1, h2, h3, h4 {
     gap: 24px;
   }
 
-  /* Part 4: top places, title and link stack, cards one under the other */
+  /* Part 5: top places, title and link stack, cards one under the other */
   .dest-header {
     flex-direction: column;
     align-items: flex-start;
@@ -496,7 +556,7 @@ h1, h2, h3, h4 {
     gap: 24px;
   }
 
-  /* Part 5: Ready to plan, text above the button */
+  /* Part 6: ready to plan, text above the button */
   .cta-inner {
     flex-direction: column;
     align-items: flex-start;
@@ -504,7 +564,7 @@ h1, h2, h3, h4 {
     padding: 36px 6%;
   }
 
-  /* Part 6: footer, four columns become one */
+  /* Part 7: footer, four columns become one */
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 28px;
